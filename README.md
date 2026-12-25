@@ -62,3 +62,7 @@ For a revision, enter the instructions and select **Generate revision in this
 PR**. The worker writes to the original workspace branch only if it still
 matches the reviewed commit. A revision is a separate request and reruns CI
 on the same PR. Review the updated diff on GitHub before merging.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). Third-party dependencies and services remain subject to their own licenses and terms.
